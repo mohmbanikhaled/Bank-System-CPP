@@ -1,0 +1,894 @@
+﻿  clsATMScreen.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(14,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(151,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(184,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(42,44): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(63,43): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(85,3): warning C4102: 'degault': unreferenced label
+  (compiling source file 'src/clsATMScreen.cpp')
+  
+  clsClient.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsClient.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsClient.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsClient.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsClient.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsClient.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsClient.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsClient.cpp')
+  
+  clsCurrency.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrency.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrency.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsCurrency.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsCurrency.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsCurrency.cpp')
+  
+  clsCurrencyExchangeScreen.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(14,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrency.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsCurrencyExchangeScreen.cpp')
+  
+  clsDate.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsDate.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsDate.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsDate.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsDate.cpp')
+  
+  clsMainMenuScreen.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(14,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\logInRegister.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\logInRegister.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(11,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(151,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(184,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(12,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrency.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(210,3): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'src/clsMainMenuScreen.cpp')
+  
+  clsMangeUserScreen.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(14,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsMangeUserScreen.cpp')
+  
+  clsPerson.cpp
+  clsScreen.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(14,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsScreen.cpp')
+  
+  clsString.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsString.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsString.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsString.cpp')
+  
+  clsTransaction.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(151,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/clsTransaction.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(184,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/clsTransaction.cpp')
+  
+  clsTransfer.cpp
+  clsUser.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsUser.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsUser.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsUser.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsUser.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsUser.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsUser.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsUser.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/clsUser.cpp')
+  
+  clsUtility.cpp
+  clsValidate.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsValidate.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsValidate.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/clsValidate.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/clsValidate.cpp')
+  
+  logInRegister.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\logInRegister.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/logInRegister.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/logInRegister.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/logInRegister.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/logInRegister.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/logInRegister.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/logInRegister.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/logInRegister.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/logInRegister.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/logInRegister.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\logInRegister.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/logInRegister.cpp')
+  
+  loginScreen.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(2,27): warning C4616: #pragma warning: warning number '49986' not a valid compiler warning
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(14,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\logInRegister.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\logInRegister.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(11,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(151,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(184,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(12,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrency.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(210,3): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(42,44): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(63,43): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/loginScreen.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(85,3): warning C4102: 'degault': unreferenced label
+  (compiling source file 'src/loginScreen.cpp')
+  
+  oopProjects.cpp
+C:\Users\PC\Desktop\oopProjects - Copy\src\oopProjects.cpp(2,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(2,27): warning C4616: #pragma warning: warning number '49986' not a valid compiler warning
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(97,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(98,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsString.h(103,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsDate.h(105,7): warning C4101: 'lenght': unreferenced local variable
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsUser.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\Global.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsClient.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsScreen.h(14,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMangeUserScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(9,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(10,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\logInRegister.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\logInRegister.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(11,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(151,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsTransaction.h(184,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(12,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrency.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsCurrencyExchangeScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsMainMenuScreen.h(210,3): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\loginScreen.h(8,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(7,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(42,44): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(63,43): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'src/oopProjects.cpp')
+  
+C:\Users\PC\Desktop\oopProjects - Copy\includes\clsATMScreen.h(85,3): warning C4102: 'degault': unreferenced label
+  (compiling source file 'src/oopProjects.cpp')
+  
+  Generating Code...
+  oopProjects.vcxproj -> C:\Users\PC\Desktop\oopProjects - Copy\x64\Debug\oopProjects.exe
